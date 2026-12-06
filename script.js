@@ -23,7 +23,7 @@ const projects = [
     description: "An AI-powered mobile application that analyzes commercial contracts, generates summaries, identifies potential risks, and helps users understand complex legal clauses.",
     tags: ["Flutter", "Python", "MongoDB", "Gemini API", "AI"],
     highlight: "AI-powered contract summarization, clause analysis, and risk detection",
-    codeUrl: "https://github.com/",
+    codeUrl: "https://github.com/Ay1022/Final-month-project/blob/main/LawLwns%20poster.pdf",
     demoUrl: "",
   },
   {
