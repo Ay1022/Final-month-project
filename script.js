@@ -32,7 +32,7 @@ const projects = [
   description: "A responsive website built to provide a smooth browsing experience across mobile phones, tablets, and desktop screens.",
   tags: ["HTML", "CSS", "Responsive Design"],
   highlight: "Mobile-first design, media queries, Flexbox, and CSS Grid",
-  codeUrl: "https://github.com/",
+  codeUrl: "https://github.com/Ay1022/Practice-10.1.git",
   demoUrl: "",
 },
 ];
