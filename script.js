@@ -51,11 +51,9 @@ projects.forEach((project)=>{
     card.querySelector(".tags").append(span);
   });
   card.querySelector(".highlight").textContent=project.highlight;
-  
   card.querySelector(".code").href = project.codeUrl;
   card.querySelector(".demo").href = project.demoUrl;
   const image = card.querySelector(".project-img");
-
     image.src = project.img;
     image.alt = project.title;
 
