@@ -5,7 +5,6 @@
   box-sizing: border-box;
 }
 
-
 body {
   font-family: "Inter", sans-serif;
   line-height: 1.6;
@@ -49,8 +48,6 @@ body {
 }
 .info{
     flex: 1;
-    
-
 }
 .info h1{
     font-size: 60px;
@@ -63,7 +60,7 @@ body {
     #9333ea
   );
   background-clip: text;
-    -webkit-background-clip: text;
+  -webkit-background-clip: text;
   color: transparent;
 }
 .info h5{
@@ -84,7 +81,6 @@ body {
     display: flex;
     gap: 16px;
     margin-top: 30px;
-   
 }
 .link-project a{
     display: inline-flex;
@@ -185,12 +181,7 @@ body {
     font-family: monospace;
     white-space: nowrap;
 }
-.badge{
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
-  align-items: start;
-}
+
 .header-layoat{
   display: flex;
   justify-content: space-between;
@@ -224,7 +215,7 @@ body {
     gap: 20px;
 }
 .journey {
- flex: 1;
+  flex: 1;
   gap: 35px;
   align-items: center;
   border: 0.61px solid #F1F5F9;
@@ -265,9 +256,6 @@ body {
     width: 1px;
     height: 57px;
     top: 20px;
-   
-   
-
 }
 
 .journey-item p {
@@ -331,6 +319,7 @@ body {
   font-size: 12px;
   margin-bottom: 15px;
   color: #cbd5e1;
+  font-family: Menlo;
 }
 
 .terminal .green-text {
@@ -341,26 +330,25 @@ body {
   color: #60a5fa;
 }
 .tages{
-    display: flex;
+  display: flex;
     justify-content: space-between;
-    align-content: center;
     align-items: center;
+    flex-wrap: nowrap;
     margin-top: 10px;
-    padding: auto;
+    gap: 6px;
 
 }
 .tages span{
-    width: 142px;
+  flex: 1;
+    white-space: nowrap;
+    text-align: center;
     border-radius: 10px;
-    border-width: 0.61px;
     color: #45556C;
     font-weight: 300;
     font-size: 12px;
     line-height: 15px;
     border: 0.61px solid #E2E8F0;
     padding: 10px;
-    margin: auto;
-
 }
 
 
@@ -412,29 +400,6 @@ body {
     width: 100%;
     height: 100%;
     display: block;
-}
-
-.blue {
-  background: linear-gradient(90deg, #3b6fe0, #48a3c0);
-}
-
-.purple {
-  background: linear-gradient(90deg, #9333ea, #cc4488);
-}
-
-.orange {
-  background: linear-gradient(90deg, #d4672a, #cd3b3b);
-}
-
-.green {
-  background: linear-gradient(90deg, #4caf50, #48a070);
-}
-
-.icon {
-  font-size: 36px;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 12px;
-  padding: 12px 18px;
 }
 
 .content {
@@ -525,10 +490,8 @@ body {
 .time-lineList {
     position: relative;
     padding: 15px 0 15px 50px;
-     background: transparent
+    background: transparent
 }
-
-
 
 .time-lineList::before {
     content: "";
@@ -816,15 +779,11 @@ body {
     min-width: 48px;
     width: 48px;
     height: 48px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 12px;
-    color: white;
     font-size: 21px;
-
     box-shadow: 0 3px 7px rgba(0,0,0,0.15);
 }
 .purple-icon {
@@ -835,13 +794,6 @@ body {
     );
 }
 
-.blue-icon {
-    background: linear-gradient(
-        135deg,
-        #2563eb,
-        #8b5cf6
-    );
-}
 .education-content {
     flex: 1;
     min-width: 0;
@@ -941,18 +893,14 @@ body {
 .connect-icon {
     width: 48px;
     height: 48px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background: #f1f5f9;
     color: #475569;
-
     border-radius: 50%;
     font-size: 23px;
     margin-bottom: 12px;
-
     transition: all 0.3s ease;
 }
 
